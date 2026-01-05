@@ -1,0 +1,5 @@
+{
+  "name": "Gestore Turni Sabato",
+  "description": "Un'applicazione per gestire e assegnare i turni lavorativi del sabato, con supporto AI per la generazione automatica dei turni.",
+  "requestFramePermissions": []
+}
